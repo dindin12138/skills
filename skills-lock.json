@@ -1,0 +1,27 @@
+{
+  "skills": {
+    "find-skills": {
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+      "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "ip-as-logo": {
+      "commit": "1799de747f2b4e8b66cf8d9ac1055c7b7f79c2b7",
+      "computedHash": "06e0504ac763f44cf9f17ce0eabdf42f0fce37082f54876956ed68952abd976a",
+      "skillPath": "SKILL.md",
+      "source": "s1dashu/ip-as-logo-skill",
+      "sourceType": "github"
+    },
+    "logo-design": {
+      "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+      "computedHash": "1e43981509936ee4ba378f9cff590f5e547a6ed3d8b9a65ece6a43473b671ed1",
+      "skillPath": "skills/logo-design/SKILL.md",
+      "source": "kaankiziltug/logo-design-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
